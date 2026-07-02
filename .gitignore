@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets & local env
+.env
+*.key
+**/entity.key
+**/entity_mapping.enc
+
+# Pipeline I/O (confidential — never commit)
+input/
+output/
+outputs/
+maps/
+logs/
+gazetteer_review/
+
+# Generated artifacts
+**/parsed_contract.json
+**/parsed_contract.md
+**/populated_cells.json
+**/unresolved.json
+**/residual.json
+**/*.anonymized.json
+**/EXTRACT_REVIEW.md
+**/ANONYMIZE_REVIEW.md
+**/PARSE_REVIEW.md
+**/parse_raw/
+
+# Confidential business documents
+*.pdf
+*.xlsx
+*.pptx
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Scratch / debug
+test_source/
+# Allow test fixtures
+!contract_pipeline/tests/**/*.txt

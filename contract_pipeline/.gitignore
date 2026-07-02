@@ -1,0 +1,40 @@
+# Sensitive outputs — never commit
+outputs/
+output/
+input/
+maps/
+logs/
+**/entity_mapping.enc
+entity.key
+**/entity.key
+*.key
+
+# Gazetteer helper / parse artifacts
+gazetteer_review/
+**/gazetteer_suggestions.json
+**/gazetteer_snippet.py
+**/parsed_contract.json
+**/parsed_contract.md
+**/populated_cells.json
+**/unresolved.json
+**/residual.json
+**/*.anonymized.json
+**/EXTRACT_REVIEW.md
+**/ANONYMIZE_REVIEW.md
+**/PARSE_REVIEW.md
+
+# Confidential contract PDFs
+*.pdf
+
+# Parse artifacts may contain confidential text
+**/parse_raw/
+
+__pycache__/
+.venv/
+venv/
+.pytest_cache/
+*.pyc
+.env
+
+.DS_Store
+Thumbs.db
